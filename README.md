@@ -1,1 +1,1 @@
-# AppVoto
+# Aplicaciones
